@@ -12,7 +12,7 @@
 - **无缝复用已有数据**：自动识别你之前导入的 `~/Downloads/incremental_reader/data/reader.db` 与 `.env` 模型目录，无需重新导入。
 
 ## 系统要求
-- Apple Silicon (arm64) Mac，macOS 13.0+
+- Apple Silicon (arm64) Mac，macOS 13.3+
 - Rust 工具链（`rustup`），并添加目标：`rustup target add aarch64-apple-darwin`
 - Xcode Command Line Tools（`xcode-select --install`）
 

@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Keep Rust/C objects in sync with Info.plist LSMinimumSystemVersion and the swiftc target.
+export MACOSX_DEPLOYMENT_TARGET=13.3
+
 ROOT_DIR="$(cd "$(dirname "$0")" && pwd)"
 IR_CORE_DIR="$ROOT_DIR/ir_core"
 MAC_APP_DIR="$ROOT_DIR/macos-app"
@@ -31,7 +34,7 @@ while IFS= read -r f; do
 done < <(find "$MAC_APP_DIR/Sources/IncrementalReader" -name "*.swift" | sort)
 
 swiftc -O \
-  -target arm64-apple-macosx13.0 \
+  -target arm64-apple-macosx13.3 \
   -sdk "$SDK_PATH" \
   -parse-as-library \
   -import-objc-header "$IR_CORE_DIR/include/ir_core.h" \

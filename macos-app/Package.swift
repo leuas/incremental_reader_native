@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "IncrementalReader",
     platforms: [
-        .macOS(.v13)
+        .macOS("13.3")
     ],
     products: [
         .executable(name: "IncrementalReader", targets: ["IncrementalReader"])
