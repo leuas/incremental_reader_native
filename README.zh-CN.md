@@ -13,6 +13,10 @@
   - 原生 `NSEvent` 物理键码监听（彻底告别 Option 特殊字符与输入法冲突），`NSApplicationDelegate.applicationWillTerminate` 保障 `⌘Q` 原子落盘。
 - **无缝复用已有数据**：自动识别你之前导入的 `~/Downloads/incremental_reader/data/reader.db` 与 `.env` 模型目录，无需重新导入。
 
+## 使用指南
+
+工作流、快捷键、推荐设置与备份说明见 [USER_GUIDE.zh-CN.md](USER_GUIDE.zh-CN.md)。
+
 ## 系统要求
 - Apple Silicon (arm64) Mac，macOS 13.3+
 - Rust 工具链（`rustup`），并添加目标：`rustup target add aarch64-apple-darwin`

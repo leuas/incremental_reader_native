@@ -12,6 +12,10 @@ A fully native macOS app (SwiftUI + AppKit + Rust) for incremental reading and s
 - **Safe persistence**: data is flushed periodically during reviews and on `⌘Q`; `kopia_backup.sh` makes WAL-safe SQLite snapshots for [Kopia](https://kopia.io).
 - **Reuses existing data**: if you have a database from an earlier version at `~/Downloads/incremental_reader/data/reader.db`, it is picked up automatically.
 
+## User guide
+
+A guide to the reading workflow, keyboard shortcuts, settings and backups is available in Chinese: [USER_GUIDE.zh-CN.md](USER_GUIDE.zh-CN.md).
+
 ## Requirements
 
 - Apple Silicon (arm64) Mac
