@@ -1,0 +1,4 @@
+module CIrCore {
+    header "ir_core.h"
+    export *
+}

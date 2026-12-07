@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Rust build output
+ir_core/target/
+
+# Swift build output
+macos-app/.build/
+
+# Built app bundle and release archives (publish via GitHub Releases instead)
+Incremental Reader.app/
+*.zip
+
+# Personal imported media (kept locally, not published)
+media/

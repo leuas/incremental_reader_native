@@ -1,0 +1,1 @@
+/* SwiftPM C target anchor */
